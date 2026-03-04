@@ -1,0 +1,127 @@
+.header {
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem clamp(0.5rem, 1vw, 2rem);
+  padding: 0 clamp(0.5rem, 1vw, 2rem);
+  gap: clamp(0.5rem, 10vw, 8rem);
+}
+ 
+.logoImage {
+  cursor: pointer;
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+.mainButtons {
+  display: flex;
+  flex-direction: row;
+  gap: clamp(1rem, 5vw, 10rem);
+}
+
+@media (max-width: 800px) {
+  .header {
+    justify-content: space-between;
+  }
+
+  .logoImage {
+    width: 2.5rem;
+  }
+  
+  .mobileButton {
+    display: flex;
+    order: 1;
+    flex: 1;
+    justify-content: flex-start;
+    cursor: pointer;
+  }
+  
+  .header > img[alt="logo"] {
+    order: 2;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .smallButtons {
+    order: 3;
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+  
+  }
+
+  .smallButtons img {
+    width: 1.2rem;
+  }
+  
+  .mainButtons {
+    display: none;
+  }
+
+  .expandedMenu {
+    position: absolute;
+    top: 100%;
+    left: -2%;
+    background: var(--color-dark);
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 2rem;
+    transform: translateY(-20px);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+  }
+
+  .expanded {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .mbutton {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--color-gray-lightest);
+    font-size: 1rem;
+  }
+}
+
+@media ( min-width: 800px ) {
+  .mobileButton {
+    display: none;
+  }
+  .expandedMenu {
+    display: none;
+}
+}
+
+.smallButtons {
+  display: flex;
+  flex-direction: row;
+  gap: clamp(0.5rem, 3vw, 1.5rem);
+}
+
+.smallButtons img {
+  cursor: pointer;
+}
+
+.button {
+  color: black;
+  font-size: clamp(10px, 1.2vw, 16px);
+  padding: clamp(6px, 1vw, 8px) clamp(8px, 2vw, 20px);
+  background-color: #D9D9D9;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+  font-family: 'EB Garamond', serif;
+  font-weight: 500;
+  white-space: nowrap;
+}

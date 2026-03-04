@@ -1,0 +1,152 @@
+.productList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 370px);
+  gap: 2rem;
+  width: 100%;
+  
+  @media (max-width: 1200px) {
+    grid-template-columns: repeat(auto-fill, 300px);
+    gap: 1.5rem;
+  }
+  
+  @media (max-width: 900px) {
+    grid-template-columns: repeat(auto-fill, 250px);
+    gap: 1.5rem;
+  }
+  
+  @media (max-width: 600px) {
+    grid-template-columns: repeat(2, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+  
+  @media (max-width: 480px) {
+    grid-template-columns: minmax(250px, 350px);
+    justify-content: center;
+    max-width: 400px;
+  }
+}
+
+.productCard {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-gray-light);
+  padding: 1.5rem;
+  border-radius: 28px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+
+  min-width: 0;
+}
+
+.productCardHead {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.productCardHead div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+.productCardHead div img {
+  height: 1.2rem;
+  cursor: pointer;
+}
+.productCardHead div div { 
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.productCardHead p { margin: 0; }
+
+.productCardBody {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.productCardBody img {
+  width: 7rem;
+}
+
+.productCardBody p { font-size: 14px; }
+
+.productCardFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.productCardFooter div {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.buttonsInCard {
+  @media (max-width: 900px) {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+.productCardFooter div button {
+  cursor: pointer;
+  border: none;
+  font-size: 12px;
+  width: 70px;
+  height: 28px;
+  border-radius: 4px;
+  @media (max-width: 900px) {
+    width: 100%;
+  }
+}
+
+.changeGr span {
+  font-size: 10px;
+  color: var(--color-gray-dark);
+  vertical-align: super;
+}
+
+.buttonBuy {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  @media (max-width: 900px) {
+    justify-content: center;
+    gap: 0.5rem;
+  }
+}
+
+.changeGr {
+  background-color: var(--color-white);
+}
+
+.buttonBuy img {
+  height: 14px;
+}
+
+.productCardFooter div div {
+  display: flex;
+  gap: 10px;
+}
+
+.scales p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.scales {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
